@@ -1,7 +1,8 @@
 # claude-mods
 
 Claude Code mods. There is one: [`delegate`](mods/delegate/README.md), the orchestration mod. The main loop only
-delegates, and each delegation is routed by model and by effort. Other mods come back later, one at a time.
+delegates, and each delegation is routed by model and by effort. `delegate` is frozen since 2026-12-31: it takes
+defect and security fixes only, no new feature.
 
 ## Installing
 
@@ -24,9 +25,6 @@ claude --plugin-dir /path/to/claude-mods/mods/delegate
 
 The options (`main_mode`, `main_allow`) live in `settings.json` under `pluginConfigs`; the defaults are right
 without them (`block`, empty). `claude plugin list` shows the mod under "Session-only plugins" with `Status: loaded`.
-
-The marketplace also lists `superpowers` (third-party, obra/superpowers, MIT), pinned to v7.0.0 `bb92a77`; it is
-not a mod of this repository.
 
 ## Developing
 

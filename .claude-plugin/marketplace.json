@@ -2,7 +2,6 @@
   "name": "claude-mods",
   "owner": { "name": "cdeust" },
   "plugins": [
-    { "name": "delegate", "source": "./mods/delegate" },
-    { "name": "superpowers", "version": "7.0.0", "source": { "source": "github", "repo": "obra/superpowers", "ref": "v7.0.0", "sha": "bb92a77741419a4ab5f06e711a283343f1ada0c3" } }
+    { "name": "delegate", "source": "./mods/delegate" }
   ]
 }
